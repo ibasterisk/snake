@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <link rel="icon" type="image/png" href="snake.png">
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>iBasterisk Snake Edition</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/snake.js" defer></script>
+</head>
+<body>
+    <main class="arcade">
+        <header>
+            <div class="eyebrow">iBASTERISK ARCADE COLLECTION</div>
+            <h1>🐍 SNAKE <span>EDITION</span></h1>
+            <p>RETRO NEON ARCADE</p>
+        </header>
+
+        <nav class="language-switch" aria-label="Language">
+            <button type="button" data-lang="sk">🇸🇰 SK</button>
+            <button type="button" data-lang="en">🇬🇧 EN</button>
+        </nav>
+
+        <section class="scoreboard">
+            <div>SKÓRE <strong id="score">0</strong></div>
+            <div>REKORD <strong id="best">0</strong></div>
+            <div>RÝCHLOSŤ <strong id="speed">1</strong></div>
+        </section>
+
+        <section class="game-frame">
+            <canvas id="game" width="600" height="600"></canvas>
+            <div id="overlay" class="overlay">
+                <h2 id="overlay-title">SNAKE</h2>
+                <p id="overlay-text">Zbieraj jedlo a vyhýbaj sa stenám.</p>
+                <button id="start" type="button">▶ SPUSTIŤ HRU</button>
+            </div>
+        </section>
+
+        <div class="actions">
+            <button id="pause" type="button">⏸ PAUZA</button>
+            <button id="restart" type="button">↻ NOVÁ HRA</button>
+            <button id="highscore-open" type="button">🏆 REKORDY</button>
+        </div>
+
+        <div class="dpad ibasterisk-floating-controls">
+            <div class="control-help">
+                ŠÍPKY / WASD = POHYB
+                <span>MEDZERNÍK = PAUZA</span>
+            </div>
+            <button data-dir="up" aria-label="Hore">▲</button>
+            <div>
+                <button data-dir="left" aria-label="Vľavo">◀</button>
+                <button data-dir="down" aria-label="Dole">▼</button>
+                <button data-dir="right" aria-label="Vpravo">▶</button>
+            </div>
+        </div>
+
+        <footer>
+            
+            <p>Written by iBasterisk 🐄</p>
+        </footer>
+    </main>
+
+    <div id="player-modal" class="player-modal" hidden>
+        <div class="player-dialog">
+            <h2>🐍 ZADAJ SVOJE MENO</h2>
+            <input
+                type="text"
+                id="player-input"
+                maxlength="30"
+                autocomplete="nickname"
+                placeholder="Meno hráča"
+            >
+            <p id="player-error"></p>
+            <div class="player-dialog-buttons">
+                <button id="player-confirm" type="button">
+                    ▶ SPUSTIŤ HRU
+                </button>
+                <button id="player-cancel" type="button">
+                    ZRUŠIŤ
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="highscore-modal" class="player-modal" hidden>
+        <div class="player-dialog highscore-dialog"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="highscore-title">
+
+            <h2 id="highscore-title">🏆 NAJLEPŠIE SKÓRE</h2>
+
+            <ol id="highscore-list"></ol>
+
+            <button id="highscore-close" type="button">
+                ✕ ZAVRIEŤ
+            </button>
+        </div>
+    </div>
+
+</body>
+</html>

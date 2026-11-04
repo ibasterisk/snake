@@ -1,0 +1,8 @@
+services:
+  snake:
+    build: .
+    container_name: snake
+    restart: unless-stopped
+
+    ports:
+      - "${SNAKE_BIND_IP:-127.0.0.1}:3100:80"
