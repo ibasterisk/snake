@@ -1,5 +1,9 @@
 # 🐍 iBasterisk Snake Edition
 
+🇸🇰 [Slovenčina](README.md) | 🇬🇧 **English**
+
+---
+
 A retro Snake game from the
 **iBasterisk Arcade Collection**.
 
