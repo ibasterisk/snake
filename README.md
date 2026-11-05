@@ -1,6 +1,6 @@
 # 🐍 iBasterisk Snake Edition
 
-🇸🇰 **Slovenčina** | 🇬🇧 [English](README_EN.md)
+[![Slovenčina](images/sk.png)](README.md) | [![English](images/en.png)](README_EN.md)
 
 ---
 
