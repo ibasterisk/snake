@@ -2,13 +2,17 @@
 
 [![Slovenčina](images/sk.png)](README.md) | [![English](images/en.png)](README_EN.md)
 
----
-
 Retro arkádová hra Snake zo série
 **iBasterisk Arcade Collection**.
 
 Hra používa HTML5 Canvas, JavaScript, CSS
 a webový server Nginx v Docker kontajneri.
+
+**[HTTP · 3100](http://127.0.0.1:3100)** · [`source/index.html`](source/index.html) · [`docker-compose.yml`](docker-compose.yml)
+
+Zadaj meno a potvrď ho klávesom Enter. Šípkami alebo WASD ovládaj hada. Rebríček zostáva v prehliadači hráča.
+
+![🐍 iBasterisk Snake Edition](images/preview.jpg)
 
 ## 🎮 Funkcie
 
@@ -51,10 +55,9 @@ Medzi zariadeniami sa nesynchronizujú.
 
 ### Klonovanie
 
-    git clone git@github.com:ibasterisk/snake.git
+    git clone https://github.com/ibasterisk/snake.git
     cd snake
 
-Repozitár je súkromný a vyžaduje GitHub prístup.
 
 ### Konfigurácia
 
@@ -78,7 +81,7 @@ Pre Tailscale je možné použiť IP adresu servera:
 
 ### Aktualizácia
 
-    git pull
+    git pull --ff-only origin main
     sudo docker compose up -d --build
 
 ### Zastavenie

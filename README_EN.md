@@ -2,13 +2,17 @@
 
 [![Slovenčina](images/sk.png)](README.md) | [![English](images/en.png)](README_EN.md)
 
----
-
 A retro Snake game from the
 **iBasterisk Arcade Collection**.
 
 Built with HTML5 Canvas, JavaScript, CSS
 and Nginx running in a Docker container.
+
+**[HTTP · 3100](http://127.0.0.1:3100)** · [`source/index.html`](source/index.html) · [`docker-compose.yml`](docker-compose.yml)
+
+Enter your name and press Enter. Use the arrow keys or WASD to steer. Scores stay in the player’s browser.
+
+![🐍 iBasterisk Snake Edition](images/preview.jpg)
 
 ## 🎮 Features
 
@@ -51,10 +55,9 @@ and are not synchronized between devices.
 
 ### Clone the repository
 
-    git clone git@github.com:ibasterisk/snake.git
+    git clone https://github.com/ibasterisk/snake.git
     cd snake
 
-This private repository requires GitHub access.
 
 ### Configuration
 
@@ -78,7 +81,7 @@ For Tailscale access, use the server's IP:
 
 ### Update
 
-    git pull
+    git pull --ff-only origin main
     sudo docker compose up -d --build
 
 ### Stop
