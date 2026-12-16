@@ -10,7 +10,7 @@ a webový server Nginx v Docker kontajneri.
 
 **[HTTP · 3100](http://127.0.0.1:3100)** · [`source/index.html`](source/index.html) · [`docker-compose.yml`](docker-compose.yml)
 
-Zadaj meno a potvrď ho klávesom Enter. Šípkami alebo WASD ovládaj hada. Rebríček zostáva v prehliadači hráča.
+Zadajte meno a potvrďte ho klávesom Enter. Šípkami alebo WASD ovládajte hada. Rebríček zostáva v prehliadači hráča.
 
 ![🐍 iBasterisk Snake Edition](images/preview.jpg)
 
